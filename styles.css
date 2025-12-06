@@ -1,0 +1,193 @@
+body {
+  font-family: sans-serif;
+  background-color: #e6d8c3;
+  margin: 0;
+  padding: 0;
+  color: #5d866c;
+}
+
+header {
+  background-color: #c2a68c;
+}
+
+h1 {
+  color: #5d866c;
+  margin: 25px 0;
+  text-align: center;
+}
+
+h2 {
+  color: #5d866c;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+p {
+  text-align: left;
+}
+
+p,
+label,
+ul {
+  color: #5d866c;
+}
+
+section {
+  padding: 20px;
+}
+
+/* ----------------- NAV (HORIZONTAL) ----------------- */
+
+.nav-list {
+  display: flex;
+  justify-content: left;
+  gap: 20px;
+  padding: 0;
+  margin-left: 20px;
+}
+
+.nav-list li {
+  list-style: none;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #25613b;
+  font-weight: bold;
+}
+
+.nav-list a:hover {
+  color: #e6d8c3;
+}
+
+/* ----------------- LISTA DE PROYECTOS (VERTICAL) ----------------- */
+
+.project-list {
+  padding-left: 0;
+  text-align: left;
+  margin-left: 20px;
+  width: fit-content;
+}
+
+.project-list li {
+  margin-bottom: 8px;
+}
+
+.project-list a {
+  text-decoration: none;
+  color: #5d866c;
+}
+
+.project-list a:hover {
+  text-decoration: underline;
+  color: #25613b;
+}
+
+/* ----------------- FORMULARIO ----------------- */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  margin-top: 15px;
+}
+
+input,
+textarea {
+  background-color: #c2a68c;
+  border: 1px solid black;
+  padding: 8px;
+  width: 250px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: black;
+}
+
+input[type="submit"] {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+input[type="submit"]:hover {
+  background-color: #5d866c;
+  color: white;
+}
+
+/* Textarea tamaño */
+textarea {
+  width: 250px;
+  height: 150px;
+  padding: 10px;
+}
+
+/*Enlace general*/
+a {
+  text-decoration: none;
+  color: #25613b;
+}
+
+a:hover {
+  color: #c2a68c;
+}
+
+#pagina_secundaria {
+  display: flex;
+  justify-content: center;
+}
+
+/* ----------------- GALERIA (Página mascotas) ----------------- */
+
+#Galeria {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+#Galeria article {
+  background-color: #c2a68c;
+  padding: 10px;
+  border-radius: 20px;
+  width: 200px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#Galeria img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* Botón volver a la página principal*/
+#volver {
+  display: flex;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+/* ----------------- FOOTER ----------------- */
+
+footer {
+  background-color: #c2a68c;
+  color: #5d866c;
+  padding: 12px;
+  margin-top: 30px;
+  text-align: center;
+}
+
+footer p {
+  text-align: center;
+}
+
+footer a {
+  color: #25613b;
+}
+
+footer a:hover {
+  color: #e6d8c3;
+}
