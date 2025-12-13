@@ -7,13 +7,12 @@ body {
 }
 
 header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   background-color: #c2a68c;
-}
-
-h1 {
   color: #5d866c;
-  margin: 25px 0;
-  text-align: center;
+  width: 100%;
 }
 
 h2 {
@@ -23,7 +22,10 @@ h2 {
 }
 
 p {
+  padding: 0;
+  margin-bottom: 15px;
   text-align: left;
+  color: #5d866c;
 }
 
 p,
@@ -33,7 +35,7 @@ ul {
 }
 
 section {
-  padding: 20px;
+  padding: 10px 20px;
 }
 
 /* ----------------- NAV (HORIZONTAL) ----------------- */
@@ -60,22 +62,12 @@ section {
   color: #e6d8c3;
 }
 
-/* ----------------- LISTA DE PROYECTOS (VERTICAL) ----------------- */
+/* ----------------- LISTA DE PROYECTOS (HORIZONTAL) ----------------- */
 
 .project-list {
-  padding-left: 0;
-  text-align: left;
-  margin-left: 20px;
-  width: fit-content;
-}
-
-.project-list li {
-  margin-bottom: 8px;
-}
-
-.project-list a {
-  text-decoration: none;
-  color: #5d866c;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
 }
 
 .project-list a:hover {
@@ -136,30 +128,35 @@ a:hover {
 }
 
 #pagina_secundaria {
-  display: flex;
-  justify-content: center;
+  display: block;
+  text-align: center;
 }
 
 /* ----------------- GALERIA (Página mascotas) ----------------- */
 
 #Galeria {
-  display: flex;
-  flex-wrap: wrap-reverse;
-  justify-content: center;
-  gap: 20px;
-  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+  padding: 20px;
 }
 
-#Galeria article {
+.contenedor_imagen {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#Galeria .contenedor_imagen {
   background-color: #c2a68c;
   padding: 10px;
   border-radius: 20px;
-  width: 200px;
+  width: 100%;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
 }
 
 #Galeria img {
   width: 100%;
+  height: auto;
   border-radius: 20px;
 }
 
@@ -173,15 +170,15 @@ a:hover {
 /* ----------------- FOOTER ----------------- */
 
 footer {
+  display: flex;
+  flex-direction: column;
   background-color: #c2a68c;
   color: #5d866c;
   padding: 12px;
   margin-top: 30px;
-  text-align: center;
-}
-
-footer p {
-  text-align: center;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
 }
 
 footer a {
